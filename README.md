@@ -4,7 +4,7 @@ A split hero with staggered text and opposing animated visual columns.
 
 [Live Spy UI demo](https://spyui.online/blocks/hero-section-split)
 
-![Rendered neutral showcase](preview.png)
+![Rendered showcase with original media](preview-loaded.png)
 
 ## Install
 
@@ -33,10 +33,13 @@ npm install framer-motion@15.0.4 lucide-react@1.97.0 clsx@2.1.1 tailwind-merge@3
 ```tsx
 import HeroSplit from "@/components/hero-section-split";
 
-export default function Example() { return <HeroSplit />; }
+const items = Array.from({length:8}, (_,i) => ({title: `Original dashboard design ${i+1}`, imageUrl: `/demo/hero-section-split/gallery-${i+1}.svg`}));
+export default function Example() {
+  return <HeroSplit items={items} />;
+}
 ```
 
-Sample content and action destinations are illustrative; use your own production copy, authorized assets and links.
+The illustrated previews use original demo-only media. Copy the included `public/demo/` folder into your project, or supply your own authorized image URLs and production links.
 
 ## Props and behavior
 
