@@ -1,0 +1,27 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry.json",
+  "name": "hero-section-split",
+  "homepage": "https://spyui.online/blocks/hero-section-split",
+  "items": [
+    {
+      "name": "hero-section-split",
+      "type": "registry:block",
+      "title": "Split Layout",
+      "description": "A split hero with staggered text and opposing animated visual columns.",
+      "dependencies": [
+        "framer-motion@15.0.4",
+        "lucide-react@1.97.0",
+        "clsx@2.1.1",
+        "tailwind-merge@3.7.3"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/hero-section-split.tsx",
+          "type": "registry:component",
+          "target": "@components/hero-section-split.tsx"
+        }
+      ]
+    }
+  ]
+}
